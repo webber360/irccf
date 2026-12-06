@@ -1,6 +1,8 @@
-# W360 maintenance (Maintenance PR 7b): started by the webber360.com dashboard once a month. It calls the shared
-# workflow in webber360/webber360, which opens one pull request with patch/minor updates; nothing is merged or deployed
-# without the owner's "Merge and deploy" in the dashboard. Same file in every W360 Pulse repository.
+# W360 maintenance (Maintenance PR 7b/7d): started by the webber360.com dashboard (monthly run, "Prepare update PR",
+# "Check now"). It calls the shared workflow in webber360/webber360, which opens one pull request with patch/minor
+# updates and, for a site on a VPS, reads the server's status with the repository's own server secrets (read-only).
+# Nothing is merged or deployed without the owner's "Merge and deploy" in the dashboard. Same file in every W360 Pulse
+# repository; secrets are inherited, so new secrets need no change here.
 name: W360 maintenance
 
 on:
@@ -18,6 +20,5 @@ jobs:
       run_site_id: ${{ github.event.client_payload.run_site_id }}
       hook_url: ${{ github.event.client_payload.hook_url }}
       allow_claude: ${{ github.event.client_payload.allow_claude }}
-    secrets:
-      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-      W360_MAINTENANCE_HOOK_SECRET: ${{ secrets.W360_MAINTENANCE_HOOK_SECRET }}
+      mode: ${{ github.event.client_payload.mode || 'all' }}
+    secrets: inherit
