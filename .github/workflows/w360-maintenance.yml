@@ -1,0 +1,23 @@
+# W360 maintenance (Maintenance PR 7b): started by the webber360.com dashboard once a month. It calls the shared
+# workflow in webber360/webber360, which opens one pull request with patch/minor updates; nothing is merged or deployed
+# without the owner's "Merge and deploy" in the dashboard. Same file in every W360 Pulse repository.
+name: W360 maintenance
+
+on:
+  repository_dispatch:
+    types: [w360-maintenance]
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  maintenance:
+    uses: webber360/webber360/.github/workflows/pulse-maintenance.yml@main
+    with:
+      run_site_id: ${{ github.event.client_payload.run_site_id }}
+      hook_url: ${{ github.event.client_payload.hook_url }}
+      allow_claude: ${{ github.event.client_payload.allow_claude }}
+    secrets:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      W360_MAINTENANCE_HOOK_SECRET: ${{ secrets.W360_MAINTENANCE_HOOK_SECRET }}
