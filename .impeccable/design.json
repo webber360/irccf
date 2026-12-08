@@ -86,7 +86,7 @@
       "kind": "custom",
       "refersTo": "hero",
       "description": "Logo slot, name, description and link straight on the photo, no box; the logo lifts on hover.",
-      "html": "<div class=\"ds-hero-swatch ds-project\"><div class=\"ds-project-logo\"><span class=\"ds-logo-mark\">W</span></div><a class=\"ds-project-name\" href=\"#\">WRCCA World Ranking</a><p class=\"ds-project-desc\">World ranking of rock crawler RC drivers.</p></div>",
+      "html": "<div class=\"ds-hero-swatch ds-project\"><div class=\"ds-project-logo\"><span class=\"ds-logo-mark\">W</span></div><a class=\"ds-project-name\" href=\"#\">WRCCA World Ranking</a><p class=\"ds-project-desc\">World ranking of rock crawler R/C drivers.</p></div>",
       "css": ".ds-hero-swatch { background: #121212; padding: 24px; border-radius: 5px; } .ds-project { display: flex; flex-direction: column; align-items: flex-start; font-family: Inter, system-ui, sans-serif; } .ds-project-logo { height: 56px; display: flex; align-items: center; margin-bottom: 16px; } .ds-logo-mark { font: 700 44px/1 Rajdhani, 'Arial Narrow', sans-serif; color: #fff; transition: transform 220ms cubic-bezier(.23,1,.32,1); display: inline-block; } .ds-project:hover .ds-logo-mark { transform: translateY(-3px) scale(1.03); } .ds-project-name { font-size: 18px; font-weight: 600; letter-spacing: -.015em; line-height: 1.25; color: #fff; text-decoration: none; } .ds-project-name:hover { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; } .ds-project-desc { margin: 3px 0 0; font-size: 14px; line-height: 1.4; color: rgba(255,255,255,.74); }"
     },
     {

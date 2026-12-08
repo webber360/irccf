@@ -5,8 +5,8 @@
 ## Projects
 
 - [PROCRAWLER](https://getprocrawler.com): Pro Rock Crawler R/C
+- [WRCCA World Ranking](https://wrccaworldranking.org): World ranking of rock crawler R/C drivers.
 - [Linekillaz GTC](https://linekillazcompz.org): Rock Crawler R/C Series
-- [WRCCA World Ranking](https://wrccaworldranking.org): World ranking of rock crawler RC drivers.
 
 ## Organization
 
